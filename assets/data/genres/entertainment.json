@@ -1,0 +1,145 @@
+{
+  "genre": "entertainment",
+  "questions": [
+    {
+      "id": "ent_001",
+      "question": "Which 1994 film, directed by Frank Darabont, is based on a Stephen King novella and set in a prison?",
+      "options": ["The Green Mile", "The Shawshank Redemption", "Stand by Me", "Misery"],
+      "correctIndex": 1,
+      "explanation": "The Shawshank Redemption (1994) is based on King's novella 'Rita Hayworth and Shawshank Redemption' and is consistently ranked among the greatest films ever made."
+    },
+    {
+      "id": "ent_002",
+      "question": "What is the highest-grossing film of all time (not adjusted for inflation)?",
+      "options": ["Avengers: Endgame", "Avatar", "Titanic", "Star Wars: The Force Awakens"],
+      "correctIndex": 1,
+      "explanation": "James Cameron's Avatar (2009) reclaimed the top spot after its 2022 re-release, surpassing Avengers: Endgame with over $2.9 billion worldwide."
+    },
+    {
+      "id": "ent_003",
+      "question": "Which artist holds the record for the most Grammy Awards won by a single artist?",
+      "options": ["Quincy Jones", "Beyonce", "Georg Solti", "Stevie Wonder"],
+      "correctIndex": 1,
+      "explanation": "Beyonce holds the record for the most Grammy Awards won by any artist, surpassing the previous record held by classical conductor Georg Solti."
+    },
+    {
+      "id": "ent_004",
+      "question": "In the TV series 'Friends', what is the name of Ross's first wife?",
+      "options": ["Emily", "Rachel", "Carol", "Julie"],
+      "correctIndex": 2,
+      "explanation": "Carol Willick was Ross's first wife. She left him after realizing she was a lesbian, which became a recurring storyline in the show."
+    },
+    {
+      "id": "ent_005",
+      "question": "Who directed the 1972 classic 'The Godfather'?",
+      "options": ["Martin Scorsese", "Francis Ford Coppola", "Steven Spielberg", "Brian De Palma"],
+      "correctIndex": 1,
+      "explanation": "Francis Ford Coppola directed The Godfather, which won the Academy Award for Best Picture and is widely considered one of the greatest films in cinema history."
+    },
+    {
+      "id": "ent_006",
+      "question": "Which video game franchise features a character named Master Chief?",
+      "options": ["Gears of War", "Call of Duty", "Halo", "Destiny"],
+      "correctIndex": 2,
+      "explanation": "Master Chief, also known as John-117, is the protagonist of the Halo franchise, which debuted in 2001 as a launch title for the original Xbox."
+    },
+    {
+      "id": "ent_007",
+      "question": "What was the first feature-length animated film produced by Pixar?",
+      "options": ["A Bug's Life", "Toy Story", "Finding Nemo", "Monsters, Inc."],
+      "correctIndex": 1,
+      "explanation": "Toy Story (1995) was Pixar's first feature film and the first entirely computer-animated feature film ever made."
+    },
+    {
+      "id": "ent_008",
+      "question": "Which British band released the album 'Dark Side of the Moon' in 1973?",
+      "options": ["Led Zeppelin", "The Rolling Stones", "Pink Floyd", "The Who"],
+      "correctIndex": 2,
+      "explanation": "Pink Floyd's 'The Dark Side of the Moon' spent a record 937 weeks on the Billboard 200 chart and has sold over 45 million copies worldwide."
+    },
+    {
+      "id": "ent_009",
+      "question": "In which year did the first episode of 'The Simpsons' air as a standalone series?",
+      "options": ["1987", "1989", "1991", "1993"],
+      "correctIndex": 1,
+      "explanation": "The Simpsons debuted on December 17, 1989 on Fox, after originating as shorts on The Tracey Ullman Show. It became the longest-running American animated series."
+    },
+    {
+      "id": "ent_010",
+      "question": "Which actor has won the most Academy Awards for Best Actor?",
+      "options": ["Jack Nicholson", "Daniel Day-Lewis", "Tom Hanks", "Marlon Brando"],
+      "correctIndex": 1,
+      "explanation": "Daniel Day-Lewis is the only actor to have won three Best Actor Oscars: for My Left Foot (1989), There Will Be Blood (2007), and Lincoln (2012)."
+    },
+    {
+      "id": "ent_011",
+      "question": "What is the name of the fictional country where 'Black Panther' takes place?",
+      "options": ["Zamunda", "Wakanda", "Genosha", "Latveria"],
+      "correctIndex": 1,
+      "explanation": "Wakanda is the fictional East African nation in the Marvel universe, known for its vast deposits of the rare metal vibranium."
+    },
+    {
+      "id": "ent_012",
+      "question": "Which pop star is known as the 'Queen of Pop'?",
+      "options": ["Whitney Houston", "Cher", "Madonna", "Janet Jackson"],
+      "correctIndex": 2,
+      "explanation": "Madonna has been referred to as the 'Queen of Pop' since the 1980s, with a career spanning over four decades and more than 300 million records sold worldwide."
+    },
+    {
+      "id": "ent_013",
+      "question": "Which TV series features the fictional drug kingpin Walter White?",
+      "options": ["Ozark", "Narcos", "The Wire", "Breaking Bad"],
+      "correctIndex": 3,
+      "explanation": "Breaking Bad (2008-2013) follows chemistry teacher Walter White as he turns to manufacturing methamphetamine. Bryan Cranston won four Emmy Awards for the role."
+    },
+    {
+      "id": "ent_014",
+      "question": "Which composer wrote the iconic film scores for 'Jaws', 'Star Wars', and 'Indiana Jones'?",
+      "options": ["Hans Zimmer", "Ennio Morricone", "John Williams", "Howard Shore"],
+      "correctIndex": 2,
+      "explanation": "John Williams has composed some of the most recognizable film scores in history and has won five Academy Awards and been nominated over 50 times."
+    },
+    {
+      "id": "ent_015",
+      "question": "What was the first video game to be widely considered a cultural phenomenon upon its 1980 arcade release?",
+      "options": ["Space Invaders", "Donkey Kong", "Pac-Man", "Asteroids"],
+      "correctIndex": 2,
+      "explanation": "Pac-Man, created by Toru Iwatani and released by Namco in 1980, became a massive cultural phenomenon, spawning merchandise, a TV show, and a hit pop song."
+    },
+    {
+      "id": "ent_016",
+      "question": "Which film won the Academy Award for Best Picture in 2020, becoming the first non-English language film to do so?",
+      "options": ["Roma", "Parasite", "Minari", "Drive My Car"],
+      "correctIndex": 1,
+      "explanation": "Bong Joon-ho's 'Parasite' (South Korea) made history at the 2020 Oscars by winning Best Picture, Best Director, Best Original Screenplay, and Best International Feature Film."
+    },
+    {
+      "id": "ent_017",
+      "question": "Which singer's real name is Stefani Joanne Angelina Germanotta?",
+      "options": ["Adele", "Rihanna", "Lady Gaga", "Katy Perry"],
+      "correctIndex": 2,
+      "explanation": "Lady Gaga adopted her stage name inspired by the Queen song 'Radio Ga Ga.' She rose to fame in 2008 with her debut album 'The Fame.'"
+    },
+    {
+      "id": "ent_018",
+      "question": "How many films are in Peter Jackson's 'The Lord of the Rings' trilogy?",
+      "options": ["2", "3", "4", "5"],
+      "correctIndex": 1,
+      "explanation": "The trilogy consists of The Fellowship of the Ring (2001), The Two Towers (2002), and The Return of the King (2003), which won 11 Academy Awards."
+    },
+    {
+      "id": "ent_019",
+      "question": "Which streaming platform produced the hit series 'Squid Game'?",
+      "options": ["Amazon Prime Video", "Disney+", "HBO Max", "Netflix"],
+      "correctIndex": 3,
+      "explanation": "Squid Game, a South Korean survival drama, became Netflix's most-watched series after its September 2021 release, reaching over 1.65 billion viewing hours."
+    },
+    {
+      "id": "ent_020",
+      "question": "Which director is known for films such as 'Pulp Fiction', 'Kill Bill', and 'Django Unchained'?",
+      "options": ["David Fincher", "Christopher Nolan", "Quentin Tarantino", "Ridley Scott"],
+      "correctIndex": 2,
+      "explanation": "Quentin Tarantino is celebrated for his distinctive dialogue, nonlinear storylines, and homages to genre cinema. He has won two Academy Awards for Best Original Screenplay."
+    }
+  ]
+}

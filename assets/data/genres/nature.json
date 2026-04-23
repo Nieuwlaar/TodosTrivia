@@ -1,0 +1,145 @@
+{
+  "genre": "nature",
+  "questions": [
+    {
+      "id": "nat_001",
+      "question": "What is the largest land animal on Earth?",
+      "options": ["White rhinoceros", "African elephant", "Hippopotamus", "Giraffe"],
+      "correctIndex": 1,
+      "explanation": "The African elephant is the largest living land animal, with males weighing up to 6,000 kg."
+    },
+    {
+      "id": "nat_002",
+      "question": "Which gas do plants absorb from the atmosphere during photosynthesis?",
+      "options": ["Oxygen", "Nitrogen", "Carbon dioxide", "Hydrogen"],
+      "correctIndex": 2,
+      "explanation": "Plants absorb carbon dioxide and use sunlight to convert it into glucose and oxygen."
+    },
+    {
+      "id": "nat_003",
+      "question": "What type of animal is a seahorse?",
+      "options": ["Crustacean", "Mammal", "Mollusk", "Fish"],
+      "correctIndex": 3,
+      "explanation": "Seahorses are fish belonging to the genus Hippocampus. They breathe through gills and have a swim bladder."
+    },
+    {
+      "id": "nat_004",
+      "question": "Which biome receives the most rainfall per year?",
+      "options": ["Temperate forest", "Tropical rainforest", "Savanna", "Taiga"],
+      "correctIndex": 1,
+      "explanation": "Tropical rainforests receive 175\u2013300 cm of rain per year, making them the wettest land biome on Earth."
+    },
+    {
+      "id": "nat_005",
+      "question": "How many legs does a spider have?",
+      "options": ["6", "8", "10", "12"],
+      "correctIndex": 1,
+      "explanation": "Spiders are arachnids and have 8 legs, which distinguishes them from insects that have 6."
+    },
+    {
+      "id": "nat_006",
+      "question": "What is the fastest land animal?",
+      "options": ["Pronghorn antelope", "Cheetah", "Lion", "Greyhound"],
+      "correctIndex": 1,
+      "explanation": "The cheetah can reach speeds of up to 112 km/h in short bursts, making it the fastest land animal."
+    },
+    {
+      "id": "nat_007",
+      "question": "Which layer of a rainforest receives the least sunlight?",
+      "options": ["Canopy", "Emergent layer", "Forest floor", "Understory"],
+      "correctIndex": 2,
+      "explanation": "The forest floor receives less than 2% of sunlight because the dense canopy above blocks most of it."
+    },
+    {
+      "id": "nat_008",
+      "question": "What is the largest species of shark?",
+      "options": ["Great white shark", "Hammerhead shark", "Whale shark", "Tiger shark"],
+      "correctIndex": 2,
+      "explanation": "The whale shark can grow up to 12 metres long. Despite its size, it feeds mainly on plankton."
+    },
+    {
+      "id": "nat_009",
+      "question": "What is the process by which a caterpillar transforms into a butterfly called?",
+      "options": ["Hibernation", "Metamorphosis", "Migration", "Pollination"],
+      "correctIndex": 1,
+      "explanation": "Metamorphosis is the biological process of transformation from larva to adult, involving dramatic changes in body structure."
+    },
+    {
+      "id": "nat_010",
+      "question": "Which tree species is the tallest in the world?",
+      "options": ["Giant sequoia", "Douglas fir", "Coast redwood", "Sitka spruce"],
+      "correctIndex": 2,
+      "explanation": "Coast redwoods (Sequoia sempervirens) are the tallest trees, with the tallest known specimen reaching over 115 metres."
+    },
+    {
+      "id": "nat_011",
+      "question": "What causes thunder during a storm?",
+      "options": ["Clouds colliding", "Rapid expansion of heated air around lightning", "Wind shear between cloud layers", "Release of static electricity from the ground"],
+      "correctIndex": 1,
+      "explanation": "Lightning superheats the air to around 30,000 K, causing it to expand rapidly and create a shockwave we hear as thunder."
+    },
+    {
+      "id": "nat_012",
+      "question": "Which animal is known as the 'engineer of ecosystems' for building dams?",
+      "options": ["Otter", "Beaver", "Muskrat", "Platypus"],
+      "correctIndex": 1,
+      "explanation": "Beavers build dams from wood and mud, creating ponds that provide habitat for many other species."
+    },
+    {
+      "id": "nat_013",
+      "question": "What is the largest coral reef system in the world?",
+      "options": ["Mesoamerican Reef", "Great Barrier Reef", "Red Sea Coral Reef", "New Caledonia Barrier Reef"],
+      "correctIndex": 1,
+      "explanation": "The Great Barrier Reef off Australia stretches over 2,300 km and is visible from space."
+    },
+    {
+      "id": "nat_014",
+      "question": "Which insect is responsible for pollinating roughly 75% of flowering plants?",
+      "options": ["Butterfly", "Bee", "Beetle", "Moth"],
+      "correctIndex": 1,
+      "explanation": "Bees are the most important pollinators for the majority of flowering plants and many food crops worldwide."
+    },
+    {
+      "id": "nat_015",
+      "question": "What is the term for an animal that is active during the night?",
+      "options": ["Diurnal", "Crepuscular", "Nocturnal", "Cathemeral"],
+      "correctIndex": 2,
+      "explanation": "Nocturnal animals such as owls and bats are primarily active during the night and sleep during the day."
+    },
+    {
+      "id": "nat_016",
+      "question": "Which endangered great ape shares about 97% of its DNA with humans?",
+      "options": ["Gorilla", "Orangutan", "Bonobo", "Gibbon"],
+      "correctIndex": 1,
+      "explanation": "Orangutans share roughly 97% of their DNA with humans. All three species of orangutan are critically endangered."
+    },
+    {
+      "id": "nat_017",
+      "question": "What is the driest desert on Earth?",
+      "options": ["Sahara Desert", "Gobi Desert", "Atacama Desert", "Arabian Desert"],
+      "correctIndex": 2,
+      "explanation": "The Atacama Desert in Chile is the driest non-polar desert, with some areas receiving no recorded rainfall for centuries."
+    },
+    {
+      "id": "nat_018",
+      "question": "What do fungi primarily feed on?",
+      "options": ["Sunlight through photosynthesis", "Decomposing organic matter", "Minerals from rocks", "Carbon dioxide from the air"],
+      "correctIndex": 1,
+      "explanation": "Most fungi are decomposers that break down dead organic matter, recycling nutrients back into the ecosystem."
+    },
+    {
+      "id": "nat_019",
+      "question": "Which ocean zone is known as the 'Twilight Zone' where light fades away?",
+      "options": ["Epipelagic zone", "Mesopelagic zone", "Bathypelagic zone", "Abyssopelagic zone"],
+      "correctIndex": 1,
+      "explanation": "The mesopelagic zone (200\u20131,000 m deep) is called the Twilight Zone because only faint light penetrates this far."
+    },
+    {
+      "id": "nat_020",
+      "question": "What type of cloud is typically associated with thunderstorms?",
+      "options": ["Cirrus", "Stratus", "Cumulonimbus", "Altocumulus"],
+      "correctIndex": 2,
+      "explanation": "Cumulonimbus clouds are massive vertical clouds that can reach over 12 km high and produce heavy rain, lightning, and hail."
+    }
+  ]
+}

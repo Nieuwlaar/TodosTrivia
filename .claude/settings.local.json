@@ -1,0 +1,19 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(flutter --version:*)",
+      "Read(//c//**)",
+      "Bash(flutter create:*)",
+      "Bash(flutter test:*)",
+      "Bash(flutter analyze:*)",
+      "Bash(for f in assets/data/genres/*.json)",
+      "Bash(do echo -n \"$f: \")",
+      "Bash(python3 -c \"import json; d=json.load\\(open\\(''$f''\\)\\); print\\(f\"\"{len\\(d[''questions'']\\)} questions\"\"\\)\")",
+      "Bash(done)",
+      "Bash(dart run -c 'import \"\"dart:io\"\"; import \"\"dart:convert\"\"; void main\\(\\) { for \\(final f in Directory\\(\"\"assets/data/genres\"\"\\).listSync\\(\\)\\) { if \\(f is File && f.path.endsWith\\(\"\".json\"\"\\)\\) { try { final data = json.decode\\(f.readAsStringSync\\(\\)\\); final qs = data[\"\"questions\"\"] as List; print\\(\"\"${f.path}: ${qs.length} questions\"\"\\); } catch \\(e\\) { print\\(\"\"${f.path}: PARSE ERROR - $e\"\"\\); } } } }')",
+      "Bash(dart -e:*)",
+      "Bash(dart run:*)",
+      "Bash(flutter run:*)"
+    ]
+  }
+}
