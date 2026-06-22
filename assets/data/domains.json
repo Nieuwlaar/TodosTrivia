@@ -1,0 +1,37 @@
+[
+  {
+    "id": "literature",
+    "name": "Literature",
+    "description": "Great books, poetry, authors, and literary movements.",
+    "color": "#A02B93",
+    "iconAsset": "assets/images/domains/literature.png"
+  },
+  {
+    "id": "art",
+    "name": "Art",
+    "description": "Painting, sculpture, music, film, and creative movements.",
+    "color": "#E97132",
+    "iconAsset": "assets/images/domains/art.png"
+  },
+  {
+    "id": "geography",
+    "name": "Geography",
+    "description": "Countries, capitals, landforms, and the natural world.",
+    "color": "#0F9ED5",
+    "iconAsset": "assets/images/domains/geography.png"
+  },
+  {
+    "id": "history",
+    "name": "History",
+    "description": "Civilizations, wars, leaders, and turning points.",
+    "color": "#156082",
+    "iconAsset": "assets/images/domains/history.png"
+  },
+  {
+    "id": "science",
+    "name": "Science",
+    "description": "Physics, biology, chemistry, nature, and technology.",
+    "color": "#196B24",
+    "iconAsset": "assets/images/domains/science.png"
+  }
+]

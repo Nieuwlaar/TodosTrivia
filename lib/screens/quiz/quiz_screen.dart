@@ -59,6 +59,7 @@ class QuizScreen extends StatelessWidget {
           return QuestionPage(
             question: session.questions[index],
             questionIndex: index,
+            totalQuestions: session.totalQuestions,
           );
         },
       ),

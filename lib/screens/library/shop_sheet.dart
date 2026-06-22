@@ -120,7 +120,10 @@ class _CategoryGrid extends StatelessWidget {
   Widget build(BuildContext context) {
     final library = context.watch<LibraryProvider>();
     final player = context.watch<PlayerProvider>();
-    final items = library.itemsByCategory(category);
+    final items = library
+        .itemsByCategory(category)
+        .where((i) => !i.starter)
+        .toList();
     final ownedIds = player.ownedItemIds;
     final coins = player.braincoins;
 
@@ -288,7 +291,13 @@ class _ShopItemCard extends StatelessWidget {
             onPressed: () {
               final player = context.read<PlayerProvider>();
               final library = context.read<LibraryProvider>();
-              final success = player.purchaseItem(item.id, item.price);
+              final capacity = item.category == ItemCategory.books
+                  ? library.slot(item.slotId)?.bookGrid?.capacity
+                  : null;
+              final success = player.purchaseItem(
+                item,
+                bookshelfCapacity: capacity,
+              );
               if (success) {
                 library.markRecentPurchase(item.id);
               }

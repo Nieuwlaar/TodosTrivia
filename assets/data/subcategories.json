@@ -1,0 +1,62 @@
+[
+  {
+    "id": "literature_classics",
+    "domainId": "literature",
+    "name": "Classics",
+    "description": "Great works from Shakespeare to Hemingway."
+  },
+  {
+    "id": "literature_modern_contemporary",
+    "domainId": "literature",
+    "name": "Modern & Contemporary",
+    "description": "20th- and 21st-century novels and their authors."
+  },
+  {
+    "id": "literature_authors_history",
+    "domainId": "literature",
+    "name": "Authors & Literary History",
+    "description": "The lives, movements, and historical context behind the canon."
+  },
+  {
+    "id": "literature_genres",
+    "domainId": "literature",
+    "name": "Genres",
+    "description": "Poetry, drama, science fiction, mystery, and other forms."
+  },
+  {
+    "id": "art_masterpieces",
+    "domainId": "art",
+    "name": "Masterpieces",
+    "description": "Famous films, music, and pop-culture touchstones."
+  },
+  {
+    "id": "geography_world",
+    "domainId": "geography",
+    "name": "World Geography",
+    "description": "Countries, capitals, and the physical world."
+  },
+  {
+    "id": "history_world",
+    "domainId": "history",
+    "name": "World History",
+    "description": "Key events, leaders, and turning points across civilizations."
+  },
+  {
+    "id": "science_basics",
+    "domainId": "science",
+    "name": "Science Basics",
+    "description": "Physics, chemistry, and the fundamental sciences."
+  },
+  {
+    "id": "science_nature",
+    "domainId": "science",
+    "name": "Nature",
+    "description": "Plants, animals, and the natural environment."
+  },
+  {
+    "id": "science_technology",
+    "domainId": "science",
+    "name": "Technology",
+    "description": "Gadgets, computing, and modern engineering."
+  }
+]

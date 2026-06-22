@@ -33,7 +33,7 @@ class QuizProgressBar extends StatelessWidget {
                   value: value,
                   backgroundColor: AppColors.progressBg,
                   valueColor: const AlwaysStoppedAnimation(
-                    AppColors.progressFill,
+                    AppColors.primary,
                   ),
                   minHeight: 10,
                 );

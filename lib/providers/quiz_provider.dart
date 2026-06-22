@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 import '../config/constants.dart';
-import '../models/genre.dart';
 import '../models/quiz_session.dart';
+import '../models/subcategory.dart';
 import '../services/quiz_loader_service.dart';
 
 class QuizProvider extends ChangeNotifier {
@@ -10,6 +10,7 @@ class QuizProvider extends ChangeNotifier {
   PageController? _pageController;
   bool _hasAnswered = false;
   bool _showingResults = false;
+  int _currentWager = AppConstants.wagerDefault;
 
   QuizProvider(this._loader);
 
@@ -18,24 +19,38 @@ class QuizProvider extends ChangeNotifier {
   PageController? get pageController => _pageController;
   bool get hasAnswered => _hasAnswered;
   bool get showingResults => _showingResults;
+  int get currentWager => _currentWager;
 
-  Future<void> startQuiz(Genre genre) async {
-    final questions = await _loader.loadQuestions(genre.quizFile);
+  Future<void> startQuiz(Subcategory subcategory, int level) async {
+    final questions = await _loader.loadQuestions(subcategory, level);
+    if (questions.isEmpty) return;
     final shuffled = List.of(questions)..shuffle();
     _session = QuizSession(
-      genre: genre,
+      subcategory: subcategory,
+      level: level,
       questions: shuffled.take(AppConstants.questionsPerQuiz).toList(),
     );
     _pageController = PageController();
     _hasAnswered = false;
     _showingResults = false;
+    _currentWager = AppConstants.wagerDefault;
+    notifyListeners();
+  }
+
+  void setWager(int wager) {
+    if (_hasAnswered) return;
+    _currentWager = wager.clamp(
+      AppConstants.wagerMin,
+      AppConstants.wagerMax,
+    );
     notifyListeners();
   }
 
   bool submitAnswer(int optionIndex) {
     if (_hasAnswered || _session == null) return false;
     _hasAnswered = true;
-    final correct = _session!.submitAnswer(optionIndex);
+    final correct =
+        _session!.submitAnswer(optionIndex, wager: _currentWager);
     notifyListeners();
     return correct;
   }
@@ -44,6 +59,7 @@ class QuizProvider extends ChangeNotifier {
     if (_session == null) return;
     _session!.currentIndex = index;
     _hasAnswered = false;
+    _currentWager = AppConstants.wagerDefault;
     if (index >= _session!.questions.length) {
       _showingResults = true;
     }
@@ -55,6 +71,7 @@ class QuizProvider extends ChangeNotifier {
     _pageController?.dispose();
     _pageController = null;
     _showingResults = false;
+    _hasAnswered = false;
     notifyListeners();
   }
 

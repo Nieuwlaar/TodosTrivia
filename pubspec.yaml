@@ -1,10 +1,10 @@
-name: battle_brains
-description: "A cozy casual trivia game"
+name: todos_trivia
+description: "A learning-first trivia experience — build your library by learning."
 publish_to: 'none'
 version: 1.0.0+1
 
 environment:
-  sdk: ^3.11.0
+  sdk: ^3.10.0
 
 dependencies:
   flutter:
@@ -27,8 +27,15 @@ flutter:
 
   assets:
     - assets/data/
-    - assets/data/genres/
+    - assets/data/questions/art/
+    - assets/data/questions/geography/
+    - assets/data/questions/history/
+    - assets/data/questions/literature/
+    - assets/data/questions/science/
     - assets/images/
-    - assets/images/genres/
+    - assets/images/splash/
+    - assets/images/ui/
+    - assets/images/domains/
     - assets/images/library/
     - assets/images/library/items/
+    - assets/images/leaderboard/

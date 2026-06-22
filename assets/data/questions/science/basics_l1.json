@@ -1,0 +1,304 @@
+{
+  "questions": [
+    {
+      "id": "sci_001",
+      "question": "What planet is known as the Red Planet?",
+      "options": [
+        "Venus",
+        "Mars",
+        "Jupiter",
+        "Saturn"
+      ],
+      "correctIndex": 1,
+      "explanation": "Mars appears red due to iron oxide (rust) on its surface.",
+      "deepDive": null,
+      "level": 1,
+      "subcategoryId": "science_basics"
+    },
+    {
+      "id": "sci_002",
+      "question": "What gas do plants absorb from the atmosphere during photosynthesis?",
+      "options": [
+        "Oxygen",
+        "Nitrogen",
+        "Carbon dioxide",
+        "Hydrogen"
+      ],
+      "correctIndex": 2,
+      "explanation": "Plants take in carbon dioxide and, using sunlight, convert it into glucose and oxygen.",
+      "deepDive": null,
+      "level": 1,
+      "subcategoryId": "science_basics"
+    },
+    {
+      "id": "sci_003",
+      "question": "What is the chemical symbol for gold?",
+      "options": [
+        "Go",
+        "Gd",
+        "Au",
+        "Ag"
+      ],
+      "correctIndex": 2,
+      "explanation": "Au comes from the Latin word 'aurum', meaning gold.",
+      "deepDive": null,
+      "level": 1,
+      "subcategoryId": "science_basics"
+    },
+    {
+      "id": "sci_004",
+      "question": "How many bones are in the adult human body?",
+      "options": [
+        "186",
+        "206",
+        "226",
+        "256"
+      ],
+      "correctIndex": 1,
+      "explanation": "Adults have 206 bones. Babies are born with about 270, but many fuse together as they grow.",
+      "deepDive": null,
+      "level": 1,
+      "subcategoryId": "science_basics"
+    },
+    {
+      "id": "sci_005",
+      "question": "What is the speed of light in a vacuum, approximately?",
+      "options": [
+        "150,000 km/s",
+        "300,000 km/s",
+        "450,000 km/s",
+        "600,000 km/s"
+      ],
+      "correctIndex": 1,
+      "explanation": "Light travels at roughly 300,000 kilometers per second (about 186,000 miles per second).",
+      "deepDive": null,
+      "level": 1,
+      "subcategoryId": "science_basics"
+    },
+    {
+      "id": "sci_006",
+      "question": "Which ocean is the deepest on Earth?",
+      "options": [
+        "Atlantic Ocean",
+        "Indian Ocean",
+        "Arctic Ocean",
+        "Pacific Ocean"
+      ],
+      "correctIndex": 3,
+      "explanation": "The Pacific Ocean contains the Mariana Trench, the deepest point on Earth at about 11,034 meters.",
+      "deepDive": null,
+      "level": 1,
+      "subcategoryId": "science_basics"
+    },
+    {
+      "id": "sci_007",
+      "question": "What part of the cell contains the genetic material DNA?",
+      "options": [
+        "Mitochondria",
+        "Ribosome",
+        "Nucleus",
+        "Cell membrane"
+      ],
+      "correctIndex": 2,
+      "explanation": "The nucleus houses the cell's DNA, which carries the instructions for building proteins.",
+      "deepDive": null,
+      "level": 1,
+      "subcategoryId": "science_basics"
+    },
+    {
+      "id": "sci_008",
+      "question": "What is the most abundant gas in Earth's atmosphere?",
+      "options": [
+        "Oxygen",
+        "Carbon dioxide",
+        "Hydrogen",
+        "Nitrogen"
+      ],
+      "correctIndex": 3,
+      "explanation": "Nitrogen makes up about 78% of Earth's atmosphere, while oxygen accounts for about 21%.",
+      "deepDive": null,
+      "level": 1,
+      "subcategoryId": "science_basics"
+    },
+    {
+      "id": "sci_009",
+      "question": "Which scientist developed the theory of general relativity?",
+      "options": [
+        "Isaac Newton",
+        "Niels Bohr",
+        "Albert Einstein",
+        "Stephen Hawking"
+      ],
+      "correctIndex": 2,
+      "explanation": "Albert Einstein published his theory of general relativity in 1915, revolutionizing our understanding of gravity.",
+      "deepDive": null,
+      "level": 1,
+      "subcategoryId": "science_basics"
+    },
+    {
+      "id": "sci_010",
+      "question": "What is the hardest natural substance on Earth?",
+      "options": [
+        "Quartz",
+        "Topaz",
+        "Diamond",
+        "Corundum"
+      ],
+      "correctIndex": 2,
+      "explanation": "Diamond scores 10 on the Mohs hardness scale, making it the hardest known natural material.",
+      "deepDive": null,
+      "level": 1,
+      "subcategoryId": "science_basics"
+    },
+    {
+      "id": "sci_011",
+      "question": "Which organ in the human body is responsible for filtering blood?",
+      "options": [
+        "Liver",
+        "Kidneys",
+        "Heart",
+        "Lungs"
+      ],
+      "correctIndex": 1,
+      "explanation": "The kidneys filter about 200 liters of blood daily, removing waste products and excess fluid as urine.",
+      "deepDive": null,
+      "level": 1,
+      "subcategoryId": "science_basics"
+    },
+    {
+      "id": "sci_012",
+      "question": "What type of animal is a dolphin?",
+      "options": [
+        "Fish",
+        "Reptile",
+        "Mammal",
+        "Amphibian"
+      ],
+      "correctIndex": 2,
+      "explanation": "Dolphins are mammals -- they breathe air, are warm-blooded, and nurse their young with milk.",
+      "deepDive": null,
+      "level": 1,
+      "subcategoryId": "science_basics"
+    },
+    {
+      "id": "sci_013",
+      "question": "What does DNA stand for?",
+      "options": [
+        "Deoxyribonucleic acid",
+        "Dinitrogen acid",
+        "Dynamic nuclear arrangement",
+        "Dual nucleotide assembly"
+      ],
+      "correctIndex": 0,
+      "explanation": "Deoxyribonucleic acid is the molecule that carries genetic instructions in all living organisms.",
+      "deepDive": null,
+      "level": 1,
+      "subcategoryId": "science_basics"
+    },
+    {
+      "id": "sci_014",
+      "question": "What phenomenon causes a rainbow to appear?",
+      "options": [
+        "Reflection of light off clouds",
+        "Refraction and dispersion of light in water droplets",
+        "Ultraviolet radiation from the sun",
+        "Static electricity in the atmosphere"
+      ],
+      "correctIndex": 1,
+      "explanation": "Sunlight refracts (bends) as it enters a raindrop, splits into its component colors, and reflects back to our eyes.",
+      "deepDive": null,
+      "level": 1,
+      "subcategoryId": "science_basics"
+    },
+    {
+      "id": "sci_015",
+      "question": "How many elements are in the periodic table as of 2024?",
+      "options": [
+        "108",
+        "112",
+        "118",
+        "124"
+      ],
+      "correctIndex": 2,
+      "explanation": "There are 118 confirmed elements, with oganesson (element 118) being the most recently named.",
+      "deepDive": null,
+      "level": 1,
+      "subcategoryId": "science_basics"
+    },
+    {
+      "id": "sci_016",
+      "question": "What is the largest organ of the human body?",
+      "options": [
+        "Liver",
+        "Brain",
+        "Skin",
+        "Large intestine"
+      ],
+      "correctIndex": 2,
+      "explanation": "The skin covers about 1.5 to 2 square meters and weighs around 3.6 kilograms in an average adult.",
+      "deepDive": null,
+      "level": 1,
+      "subcategoryId": "science_basics"
+    },
+    {
+      "id": "sci_017",
+      "question": "Which force keeps planets in orbit around the Sun?",
+      "options": [
+        "Electromagnetic force",
+        "Strong nuclear force",
+        "Gravity",
+        "Centrifugal force"
+      ],
+      "correctIndex": 2,
+      "explanation": "Gravity is the attractive force between masses. The Sun's immense mass keeps all planets bound in their orbits.",
+      "deepDive": null,
+      "level": 1,
+      "subcategoryId": "science_basics"
+    },
+    {
+      "id": "sci_018",
+      "question": "What is the process by which a caterpillar becomes a butterfly called?",
+      "options": [
+        "Evolution",
+        "Metamorphosis",
+        "Germination",
+        "Pollination"
+      ],
+      "correctIndex": 1,
+      "explanation": "Metamorphosis is a dramatic biological transformation, where the caterpillar rebuilds its body inside a chrysalis.",
+      "deepDive": null,
+      "level": 1,
+      "subcategoryId": "science_basics"
+    },
+    {
+      "id": "sci_019",
+      "question": "At what temperature are Celsius and Fahrenheit equal?",
+      "options": [
+        "-40 degrees",
+        "-32 degrees",
+        "0 degrees",
+        "They never meet"
+      ],
+      "correctIndex": 0,
+      "explanation": "At -40 degrees, both scales read the same value. This can be proven by setting the conversion formula equal.",
+      "deepDive": null,
+      "level": 1,
+      "subcategoryId": "science_basics"
+    },
+    {
+      "id": "sci_020",
+      "question": "What are the tiny structures inside cells that produce energy often called?",
+      "options": [
+        "Ribosomes",
+        "Lysosomes",
+        "Mitochondria",
+        "Golgi apparatus"
+      ],
+      "correctIndex": 2,
+      "explanation": "Mitochondria are known as the 'powerhouses of the cell' because they generate ATP, the cell's energy currency.",
+      "deepDive": null,
+      "level": 1,
+      "subcategoryId": "science_basics"
+    }
+  ]
+}

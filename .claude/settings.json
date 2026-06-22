@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(cargo check *)",
+      "Bash(cargo test *)",
+      "Bash(flutter analyze *)",
+      "Bash(adb logcat *)",
+      "Bash(adb devices)",
+      "Bash(npm run dev)"
+    ]
+  }
+}

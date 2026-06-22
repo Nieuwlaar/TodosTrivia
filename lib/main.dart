@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 import 'app.dart';
+import 'providers/library_edit_provider.dart';
 import 'providers/player_provider.dart';
 import 'providers/quiz_provider.dart';
 import 'providers/library_provider.dart';
@@ -15,16 +16,21 @@ void main() async {
 
   final quizLoader = QuizLoaderService();
 
+  final libraryProvider = LibraryProvider();
+  await libraryProvider.loadItems();
+
+  final playerProvider = PlayerProvider(storageService);
+  playerProvider.seedStartersIfNeeded(libraryProvider.starterItems);
+
   runApp(
     MultiProvider(
       providers: [
-        ChangeNotifierProvider(create: (_) => PlayerProvider(storageService)),
+        ChangeNotifierProvider.value(value: playerProvider),
         ChangeNotifierProvider(create: (_) => QuizProvider(quizLoader)),
-        ChangeNotifierProvider(
-          create: (_) => LibraryProvider()..loadItems(),
-        ),
+        ChangeNotifierProvider.value(value: libraryProvider),
+        ChangeNotifierProvider(create: (_) => LibraryEditProvider()),
       ],
-      child: const BattleBrainsApp(),
+      child: const TodosTriviaApp(),
     ),
   );
 }

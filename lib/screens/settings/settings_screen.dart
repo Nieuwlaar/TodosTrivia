@@ -73,7 +73,7 @@ class SettingsScreen extends StatelessWidget {
             ListTile(
               leading:
                   Icon(Icons.info_outline_rounded, color: AppColors.primary),
-              title: Text('About BattleBrains', style: GoogleFonts.nunito()),
+              title: Text('About Todos Trivia', style: GoogleFonts.nunito()),
               subtitle: Text(
                 'Version 1.0.0',
                 style: GoogleFonts.nunito(fontSize: 12),
@@ -84,11 +84,11 @@ class SettingsScreen extends StatelessWidget {
               onTap: () {
                 showAboutDialog(
                   context: context,
-                  applicationName: 'BattleBrains',
+                  applicationName: 'Todos Trivia',
                   applicationVersion: '1.0.0',
                   children: [
                     Text(
-                      'A cozy trivia game. Test your knowledge, earn braincoins, and decorate your personal library!',
+                      'A learning-first trivia experience. Earn braincoins, level up your knowledge, and build your cozy library.',
                       style: GoogleFonts.nunito(),
                     ),
                   ],

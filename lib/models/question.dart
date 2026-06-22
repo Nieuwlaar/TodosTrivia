@@ -4,6 +4,9 @@ class Question {
   final List<String> options;
   final int correctIndex;
   final String? explanation;
+  final String? deepDive;
+  final int level;
+  final String? subcategoryId;
 
   Question({
     required this.id,
@@ -11,6 +14,9 @@ class Question {
     required this.options,
     required this.correctIndex,
     this.explanation,
+    this.deepDive,
+    this.level = 1,
+    this.subcategoryId,
   });
 
   factory Question.fromJson(Map<String, dynamic> json) {
@@ -20,6 +26,9 @@ class Question {
       options: List<String>.from(json['options'] as List),
       correctIndex: json['correctIndex'] as int,
       explanation: json['explanation'] as String?,
+      deepDive: json['deepDive'] as String?,
+      level: json['level'] as int? ?? 1,
+      subcategoryId: json['subcategoryId'] as String?,
     );
   }
 }

@@ -1,0 +1,304 @@
+{
+  "questions": [
+    {
+      "id": "his_001",
+      "question": "Which ancient civilization built the Great Pyramid of Giza?",
+      "options": [
+        "Roman Empire",
+        "Ancient Egypt",
+        "Mesopotamia",
+        "Ancient Greece"
+      ],
+      "correctIndex": 1,
+      "explanation": "The Great Pyramid of Giza was built around 2560 BCE for Pharaoh Khufu during Egypt's Old Kingdom period.",
+      "deepDive": null,
+      "level": 1,
+      "subcategoryId": "history_world"
+    },
+    {
+      "id": "his_002",
+      "question": "In which year did Christopher Columbus first reach the Americas?",
+      "options": [
+        "1488",
+        "1492",
+        "1500",
+        "1510"
+      ],
+      "correctIndex": 1,
+      "explanation": "Columbus sailed from Spain and landed in the Bahamas on October 12, 1492, opening the age of European exploration of the Americas.",
+      "deepDive": null,
+      "level": 1,
+      "subcategoryId": "history_world"
+    },
+    {
+      "id": "his_003",
+      "question": "Who was the first Emperor of Rome?",
+      "options": [
+        "Julius Caesar",
+        "Nero",
+        "Augustus",
+        "Caligula"
+      ],
+      "correctIndex": 2,
+      "explanation": "Augustus (born Octavian) became the first Roman Emperor in 27 BCE after defeating Mark Antony and Cleopatra.",
+      "deepDive": null,
+      "level": 1,
+      "subcategoryId": "history_world"
+    },
+    {
+      "id": "his_004",
+      "question": "The Magna Carta was signed in which country?",
+      "options": [
+        "France",
+        "England",
+        "Spain",
+        "Italy"
+      ],
+      "correctIndex": 1,
+      "explanation": "King John of England sealed the Magna Carta in 1215 at Runnymede, limiting royal power and laying groundwork for constitutional law.",
+      "deepDive": null,
+      "level": 1,
+      "subcategoryId": "history_world"
+    },
+    {
+      "id": "his_005",
+      "question": "Which inventor is credited with developing the first practical printing press in Europe?",
+      "options": [
+        "Leonardo da Vinci",
+        "Johannes Gutenberg",
+        "Galileo Galilei",
+        "William Caxton"
+      ],
+      "correctIndex": 1,
+      "explanation": "Johannes Gutenberg introduced movable-type printing to Europe around 1440, revolutionizing the spread of knowledge.",
+      "deepDive": null,
+      "level": 1,
+      "subcategoryId": "history_world"
+    },
+    {
+      "id": "his_006",
+      "question": "What event is commonly considered the start of World War I?",
+      "options": [
+        "The sinking of the Lusitania",
+        "The assassination of Archduke Franz Ferdinand",
+        "The invasion of Poland",
+        "The Treaty of Versailles"
+      ],
+      "correctIndex": 1,
+      "explanation": "The assassination of Archduke Franz Ferdinand of Austria-Hungary in Sarajevo on June 28, 1914 triggered the alliance system that led to World War I.",
+      "deepDive": null,
+      "level": 1,
+      "subcategoryId": "history_world"
+    },
+    {
+      "id": "his_007",
+      "question": "Which dynasty built the Great Wall of China as we largely know it today?",
+      "options": [
+        "Han Dynasty",
+        "Tang Dynasty",
+        "Ming Dynasty",
+        "Qin Dynasty"
+      ],
+      "correctIndex": 2,
+      "explanation": "While earlier dynasties built wall sections, the Ming Dynasty (1368-1644) constructed most of the iconic stone and brick wall that survives today.",
+      "deepDive": null,
+      "level": 1,
+      "subcategoryId": "history_world"
+    },
+    {
+      "id": "his_008",
+      "question": "Who painted the ceiling of the Sistine Chapel?",
+      "options": [
+        "Raphael",
+        "Michelangelo",
+        "Botticelli",
+        "Donatello"
+      ],
+      "correctIndex": 1,
+      "explanation": "Michelangelo painted the Sistine Chapel ceiling between 1508 and 1512, commissioned by Pope Julius II during the Renaissance.",
+      "deepDive": null,
+      "level": 1,
+      "subcategoryId": "history_world"
+    },
+    {
+      "id": "his_009",
+      "question": "The Berlin Wall fell in which year?",
+      "options": [
+        "1987",
+        "1989",
+        "1991",
+        "1993"
+      ],
+      "correctIndex": 1,
+      "explanation": "The Berlin Wall fell on November 9, 1989, symbolizing the end of the Cold War and leading to German reunification in 1990.",
+      "deepDive": null,
+      "level": 1,
+      "subcategoryId": "history_world"
+    },
+    {
+      "id": "his_010",
+      "question": "Which ancient civilization is credited with inventing the first known writing system, cuneiform?",
+      "options": [
+        "Ancient Egypt",
+        "Indus Valley",
+        "Sumer",
+        "Ancient China"
+      ],
+      "correctIndex": 2,
+      "explanation": "The Sumerians of Mesopotamia developed cuneiform around 3400 BCE, using wedge-shaped marks on clay tablets.",
+      "deepDive": null,
+      "level": 1,
+      "subcategoryId": "history_world"
+    },
+    {
+      "id": "his_011",
+      "question": "Who was the leader of the Soviet Union during most of World War II?",
+      "options": [
+        "Vladimir Lenin",
+        "Leon Trotsky",
+        "Joseph Stalin",
+        "Nikita Khrushchev"
+      ],
+      "correctIndex": 2,
+      "explanation": "Joseph Stalin led the Soviet Union from the mid-1920s until his death in 1953, including the critical World War II years.",
+      "deepDive": null,
+      "level": 1,
+      "subcategoryId": "history_world"
+    },
+    {
+      "id": "his_012",
+      "question": "The French Revolution began with the storming of which fortress?",
+      "options": [
+        "The Louvre",
+        "The Bastille",
+        "Versailles",
+        "Notre-Dame"
+      ],
+      "correctIndex": 1,
+      "explanation": "The storming of the Bastille on July 14, 1789 became the iconic moment marking the start of the French Revolution.",
+      "deepDive": null,
+      "level": 1,
+      "subcategoryId": "history_world"
+    },
+    {
+      "id": "his_013",
+      "question": "Which explorer led the first expedition to successfully circumnavigate the globe?",
+      "options": [
+        "Vasco da Gama",
+        "Ferdinand Magellan",
+        "Sir Francis Drake",
+        "James Cook"
+      ],
+      "correctIndex": 1,
+      "explanation": "Ferdinand Magellan organized the expedition in 1519. Though he died in the Philippines, his crew completed the voyage in 1522.",
+      "deepDive": null,
+      "level": 1,
+      "subcategoryId": "history_world"
+    },
+    {
+      "id": "his_014",
+      "question": "What was the name of the ship on which the Pilgrims sailed to America in 1620?",
+      "options": [
+        "Santa Maria",
+        "Mayflower",
+        "Endeavour",
+        "Victoria"
+      ],
+      "correctIndex": 1,
+      "explanation": "The Mayflower carried 102 passengers from England to Plymouth, Massachusetts, where they established one of the first permanent colonies.",
+      "deepDive": null,
+      "level": 1,
+      "subcategoryId": "history_world"
+    },
+    {
+      "id": "his_015",
+      "question": "The Atomic bombs were dropped on Hiroshima and which other Japanese city in 1945?",
+      "options": [
+        "Tokyo",
+        "Osaka",
+        "Nagasaki",
+        "Kyoto"
+      ],
+      "correctIndex": 2,
+      "explanation": "The United States dropped atomic bombs on Hiroshima (August 6) and Nagasaki (August 9, 1945), leading to Japan's surrender in WWII.",
+      "deepDive": null,
+      "level": 1,
+      "subcategoryId": "history_world"
+    },
+    {
+      "id": "his_016",
+      "question": "Who was the Mongol leader that created the largest contiguous land empire in history?",
+      "options": [
+        "Kublai Khan",
+        "Timur",
+        "Genghis Khan",
+        "Attila the Hun"
+      ],
+      "correctIndex": 2,
+      "explanation": "Genghis Khan united the Mongol tribes and conquered vast territories across Asia and Europe in the early 13th century.",
+      "deepDive": null,
+      "level": 1,
+      "subcategoryId": "history_world"
+    },
+    {
+      "id": "his_017",
+      "question": "Which treaty officially ended World War I?",
+      "options": [
+        "Treaty of Paris",
+        "Treaty of Versailles",
+        "Treaty of Ghent",
+        "Treaty of Tordesillas"
+      ],
+      "correctIndex": 1,
+      "explanation": "The Treaty of Versailles was signed on June 28, 1919, imposing heavy reparations on Germany and redrawing European borders.",
+      "deepDive": null,
+      "level": 1,
+      "subcategoryId": "history_world"
+    },
+    {
+      "id": "his_018",
+      "question": "In which century did the Black Death kill roughly one-third of Europe's population?",
+      "options": [
+        "12th century",
+        "13th century",
+        "14th century",
+        "15th century"
+      ],
+      "correctIndex": 2,
+      "explanation": "The Black Death (bubonic plague) swept through Europe primarily between 1347 and 1351, killing an estimated 25-50 million people.",
+      "deepDive": null,
+      "level": 1,
+      "subcategoryId": "history_world"
+    },
+    {
+      "id": "his_019",
+      "question": "Who was the first person to walk on the Moon?",
+      "options": [
+        "Buzz Aldrin",
+        "Yuri Gagarin",
+        "Neil Armstrong",
+        "John Glenn"
+      ],
+      "correctIndex": 2,
+      "explanation": "Neil Armstrong became the first person to walk on the Moon on July 20, 1969 during NASA's Apollo 11 mission.",
+      "deepDive": null,
+      "level": 1,
+      "subcategoryId": "history_world"
+    },
+    {
+      "id": "his_020",
+      "question": "The ancient city of Machu Picchu was built by which civilization?",
+      "options": [
+        "Maya",
+        "Aztec",
+        "Olmec",
+        "Inca"
+      ],
+      "correctIndex": 3,
+      "explanation": "Machu Picchu was built in the 15th century by the Inca Empire, high in the Andes Mountains of present-day Peru.",
+      "deepDive": null,
+      "level": 1,
+      "subcategoryId": "history_world"
+    }
+  ]
+}
